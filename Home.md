@@ -1,0 +1,3 @@
+# Welcome to the 8BitStepSequencer wiki!
+
+## trying this wiki thing...
